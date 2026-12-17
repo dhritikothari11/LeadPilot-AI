@@ -1,0 +1,7 @@
+# Reflection draft — adapt after your own walkthrough
+
+The design deliberately separates language understanding from deterministic policy. This makes business thresholds, consent checks, identity and status transitions inspectable, rather than relying on a model to decide whether to contact someone. SQLite and simulated integrations let the workflow run without external credentials and keep the focus on evaluation.
+
+The offline development comparison shows that expanding service aliases and Hinglish intent rules improves coverage on the included fixtures, but the dataset is small and was used during development. This is not proof of real-model accuracy. Live prompt comparison, held-out labels and confidence calibration remain necessary. Offline token cost is zero; live cost and latency must be measured using the configured model and actual usage. Local transactions simplify deduplication but holding a write lock during extraction limits throughput. The regex guards and log masking cannot guarantee safety or privacy for arbitrary input. The booking simulator records preferences, not a real meeting.
+
+The next improvements would be a durable asynchronous outbox, verified calendar booking, authenticated webhooks, robust consent/identity resolution, stricter evidence grounding, and a human feedback loop using conversion and handover outcomes. Before submission, the candidate should verify these tradeoffs and update this reflection with personal observations from their actual implementation and model runs.

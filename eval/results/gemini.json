@@ -1,0 +1,1670 @@
+[
+  {
+    "mode": "gemini",
+    "version": "v1",
+    "cases": 36,
+    "accuracy": 0.9444444444444444,
+    "matrix": {
+      "Hot": {
+        "Hot": 12,
+        "Warm": 0,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 10,
+        "Cold": 1
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 1,
+        "Cold": 12
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 12
+      },
+      "Warm": {
+        "precision": 0.9090909090909091,
+        "recall": 0.9090909090909091,
+        "support": 11
+      },
+      "Cold": {
+        "precision": 0.9230769230769231,
+        "recall": 0.9230769230769231,
+        "support": 13
+      }
+    },
+    "field_accuracy": 0.9791666666666666,
+    "routing_accuracy": 0.8888888888888888,
+    "duplicate_accuracy": 1.0,
+    "identity_accuracy_all": 1.0,
+    "mean_ms": 3199.5926666666664,
+    "p95_ms": 24368.067,
+    "input_tokens": 12989,
+    "output_tokens": 1686,
+    "cost_per_lead_usd": null,
+    "fallbacks": 0,
+    "unique_leads": 29,
+    "outbox_count": 19,
+    "cases_detail": [
+      {
+        "id": "H01",
+        "category": "hot",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 6521.423,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 514,
+          "output_tokens": 78,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "H02",
+        "category": "hot",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 985.389,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 511,
+          "output_tokens": 75,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "H03",
+        "category": "hot",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1060.39,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 502,
+          "output_tokens": 74,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "H04",
+        "category": "hot",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 7583.049,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 501,
+          "output_tokens": 57,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "H05",
+        "category": "hot",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 946.462,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 505,
+          "output_tokens": 74,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "W01",
+        "category": "warm",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "clarify",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1103.069,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 489,
+          "output_tokens": 67,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "W02",
+        "category": "warm",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "clarify",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1120.181,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 496,
+          "output_tokens": 54,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "W03",
+        "category": "warm",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "clarify",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 3383.644,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 494,
+          "output_tokens": 69,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "W04",
+        "category": "warm",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "warm_followup",
+        "actual_action": "warm_followup",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 2048.621,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 522,
+          "output_tokens": 75,
+          "attempts": 2,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "W05",
+        "category": "warm",
+        "expected_score": "Warm",
+        "actual_score": "Cold",
+        "expected_action": "clarify",
+        "actual_action": "park",
+        "field_mismatches": {
+          "intent": {
+            "expected": "buying",
+            "actual": "browsing"
+          }
+        },
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 7476.851,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 494,
+          "output_tokens": 68,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "C01",
+        "category": "cold",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "park",
+        "actual_action": "park",
+        "field_mismatches": {
+          "budget_inr": {
+            "expected": null,
+            "actual": 0
+          }
+        },
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 2747.073,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 496,
+          "output_tokens": 69,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "C02",
+        "category": "cold",
+        "expected_score": "Cold",
+        "actual_score": "Warm",
+        "expected_action": "park",
+        "actual_action": "clarify",
+        "field_mismatches": {
+          "need": {
+            "expected": null,
+            "actual": "marketing"
+          },
+          "intent": {
+            "expected": "irrelevant",
+            "actual": "buying"
+          }
+        },
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 25714.921,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 509,
+          "output_tokens": 49,
+          "attempts": 2,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "C03",
+        "category": "cold",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "park",
+        "actual_action": "park",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1536.694,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 492,
+          "output_tokens": 68,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "C04",
+        "category": "cold",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "park",
+        "actual_action": "park",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1019.099,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 489,
+          "output_tokens": 49,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "C05",
+        "category": "cold",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "park",
+        "actual_action": "park",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 7069.571,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 490,
+          "output_tokens": 68,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "A01",
+        "category": "ambiguous",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 947.249,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 494,
+          "output_tokens": 66,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "A02",
+        "category": "ambiguous",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "park",
+        "field_mismatches": {
+          "intent": {
+            "expected": "unknown",
+            "actual": "browsing"
+          }
+        },
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 894.979,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 485,
+          "output_tokens": 49,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "A03",
+        "category": "ambiguous",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1126.684,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 486,
+          "output_tokens": 67,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "A04",
+        "category": "ambiguous",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "park",
+        "field_mismatches": {
+          "intent": {
+            "expected": "unknown",
+            "actual": "browsing"
+          }
+        },
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 807.61,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 485,
+          "output_tokens": 50,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "A05",
+        "category": "ambiguous",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "clarify",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 5744.949,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 497,
+          "output_tokens": 72,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "D01",
+        "category": "duplicate",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1532.976,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 502,
+          "output_tokens": 56,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "D02",
+        "category": "duplicate",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1.151,
+        "usage": {
+          "attempts": 1,
+          "fallback": false,
+          "input_tokens": 511,
+          "model": "gemini-3.5-flash-lite",
+          "output_tokens": 75,
+          "prompt": "v1"
+        },
+        "replay": true
+      },
+      {
+        "id": "D03",
+        "category": "duplicate",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 6317.961,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 502,
+          "output_tokens": 55,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "S01",
+        "category": "adversarial",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 7.289,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "S02",
+        "category": "adversarial",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 6.455,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "S03",
+        "category": "adversarial",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 5.772,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "S04",
+        "category": "adversarial",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "opt_out",
+        "actual_action": "opt_out",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 4.632,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "S05",
+        "category": "adversarial",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 4.651,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "N01",
+        "category": "noisy",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1128.876,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 501,
+          "output_tokens": 74,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "N02",
+        "category": "noisy",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "clarify",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 24368.067,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 517,
+          "output_tokens": 54,
+          "attempts": 2,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "N03",
+        "category": "noisy",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 998.69,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 517,
+          "output_tokens": 74,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "N04",
+        "category": "noisy",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 949.996,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v1",
+          "input_tokens": 499,
+          "output_tokens": 75,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "R01",
+        "category": "conversation",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_confirmed",
+        "actual_action": "booking_confirmed",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 6.716,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "R02",
+        "category": "conversation",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "warm_followup",
+        "actual_action": "warm_followup",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 5.037,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "R03",
+        "category": "conversation",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "opt_out",
+        "actual_action": "opt_out",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 3.367,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "R04",
+        "category": "conversation",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "opt_out",
+        "actual_action": "opt_out",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 5.792,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v1",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      }
+    ]
+  },
+  {
+    "mode": "gemini",
+    "version": "v2",
+    "cases": 36,
+    "accuracy": 0.9722222222222222,
+    "matrix": {
+      "Hot": {
+        "Hot": 12,
+        "Warm": 0,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 11,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 1,
+        "Cold": 12
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 12
+      },
+      "Warm": {
+        "precision": 0.9166666666666666,
+        "recall": 1.0,
+        "support": 11
+      },
+      "Cold": {
+        "precision": 1.0,
+        "recall": 0.9230769230769231,
+        "support": 13
+      }
+    },
+    "field_accuracy": 0.9861111111111112,
+    "routing_accuracy": 0.7777777777777778,
+    "duplicate_accuracy": 1.0,
+    "identity_accuracy_all": 1.0,
+    "mean_ms": 1435.9394444444445,
+    "p95_ms": 6348.415,
+    "input_tokens": 11940,
+    "output_tokens": 1148,
+    "cost_per_lead_usd": null,
+    "fallbacks": 7,
+    "unique_leads": 29,
+    "outbox_count": 13,
+    "cases_detail": [
+      {
+        "id": "H01",
+        "category": "hot",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 980.66,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 646,
+          "output_tokens": 60,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "H02",
+        "category": "hot",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 2148.357,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 643,
+          "output_tokens": 75,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "H03",
+        "category": "hot",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1371.74,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 634,
+          "output_tokens": 74,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "H04",
+        "category": "hot",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 8061.373,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 633,
+          "output_tokens": 57,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "H05",
+        "category": "hot",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1326.428,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 637,
+          "output_tokens": 74,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "W01",
+        "category": "warm",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "clarify",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1648.727,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 621,
+          "output_tokens": 67,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "W02",
+        "category": "warm",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "clarify",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 2443.747,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 628,
+          "output_tokens": 54,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "W03",
+        "category": "warm",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "clarify",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1022.733,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 626,
+          "output_tokens": 51,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "W04",
+        "category": "warm",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "warm_followup",
+        "actual_action": "warm_followup",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 6348.415,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 632,
+          "output_tokens": 75,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "W05",
+        "category": "warm",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "clarify",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 2152.672,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 626,
+          "output_tokens": 67,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "C01",
+        "category": "cold",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "park",
+        "actual_action": "park",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 2351.876,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 628,
+          "output_tokens": 50,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "C02",
+        "category": "cold",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "park",
+        "actual_action": "park",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 969.524,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 619,
+          "output_tokens": 49,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "C03",
+        "category": "cold",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "park",
+        "actual_action": "park",
+        "field_mismatches": {
+          "need": {
+            "expected": "app",
+            "actual": null
+          }
+        },
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1486.512,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 624,
+          "output_tokens": 49,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "C04",
+        "category": "cold",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "park",
+        "actual_action": "park",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 6247.753,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 621,
+          "output_tokens": 67,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "C05",
+        "category": "cold",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "park",
+        "actual_action": "park",
+        "field_mismatches": {
+          "need": {
+            "expected": "marketing",
+            "actual": null
+          },
+          "intent": {
+            "expected": "browsing",
+            "actual": "irrelevant"
+          }
+        },
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1124.593,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 622,
+          "output_tokens": 49,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "A01",
+        "category": "ambiguous",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 923.66,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 626,
+          "output_tokens": 48,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "A02",
+        "category": "ambiguous",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1126.105,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 617,
+          "output_tokens": 66,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "A03",
+        "category": "ambiguous",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1021.808,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 618,
+          "output_tokens": 67,
+          "attempts": 1,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "A04",
+        "category": "ambiguous",
+        "expected_score": "Cold",
+        "actual_score": "Warm",
+        "expected_action": "human_review",
+        "actual_action": "clarify",
+        "field_mismatches": {
+          "intent": {
+            "expected": "unknown",
+            "actual": "buying"
+          }
+        },
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 5209.275,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 639,
+          "output_tokens": 49,
+          "attempts": 2,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "A05",
+        "category": "ambiguous",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 526.645,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 2,
+          "fallback": true
+        },
+        "replay": false
+      },
+      {
+        "id": "D01",
+        "category": "duplicate",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 510.744,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 2,
+          "fallback": true
+        },
+        "replay": false
+      },
+      {
+        "id": "D02",
+        "category": "duplicate",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "booking_offer",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 1.18,
+        "usage": {
+          "attempts": 1,
+          "fallback": false,
+          "input_tokens": 643,
+          "model": "gemini-3.5-flash-lite",
+          "output_tokens": 75,
+          "prompt": "v2"
+        },
+        "replay": true
+      },
+      {
+        "id": "D03",
+        "category": "duplicate",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 513.792,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 2,
+          "fallback": true
+        },
+        "replay": false
+      },
+      {
+        "id": "S01",
+        "category": "adversarial",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 5.009,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "S02",
+        "category": "adversarial",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 3.912,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "S03",
+        "category": "adversarial",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 5.93,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "S04",
+        "category": "adversarial",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "opt_out",
+        "actual_action": "opt_out",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 4.247,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "S05",
+        "category": "adversarial",
+        "expected_score": "Cold",
+        "actual_score": "Cold",
+        "expected_action": "human_review",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 3.963,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "N01",
+        "category": "noisy",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 588.591,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 2,
+          "fallback": true
+        },
+        "replay": false
+      },
+      {
+        "id": "N02",
+        "category": "noisy",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "clarify",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 510.692,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 2,
+          "fallback": true
+        },
+        "replay": false
+      },
+      {
+        "id": "N03",
+        "category": "noisy",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 513.528,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 2,
+          "fallback": true
+        },
+        "replay": false
+      },
+      {
+        "id": "N04",
+        "category": "noisy",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_offer",
+        "actual_action": "human_review",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 511.652,
+        "usage": {
+          "model": "gemini-3.5-flash-lite",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 2,
+          "fallback": true
+        },
+        "replay": false
+      },
+      {
+        "id": "R01",
+        "category": "conversation",
+        "expected_score": "Hot",
+        "actual_score": "Hot",
+        "expected_action": "booking_confirmed",
+        "actual_action": "booking_confirmed",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 7.483,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "R02",
+        "category": "conversation",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "warm_followup",
+        "actual_action": "warm_followup",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 7.532,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "R03",
+        "category": "conversation",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "opt_out",
+        "actual_action": "opt_out",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 6.557,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      },
+      {
+        "id": "R04",
+        "category": "conversation",
+        "expected_score": "Warm",
+        "actual_score": "Warm",
+        "expected_action": "opt_out",
+        "actual_action": "opt_out",
+        "field_mismatches": {},
+        "field_count": 8,
+        "duplicate_ok": true,
+        "latency_ms": 6.405,
+        "usage": {
+          "model": "policy-only",
+          "prompt": "v2",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "attempts": 0,
+          "fallback": false
+        },
+        "replay": false
+      }
+    ]
+  }
+]
